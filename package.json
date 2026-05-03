@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.2.6",
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@zeit/ncc": "^0.20.5"
